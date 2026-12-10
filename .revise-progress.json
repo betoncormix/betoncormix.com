@@ -642,7 +642,15 @@
     "/categories/rumah/biaya-cor-readymix-untuk-rumah-di-warungkondang-cianjur/",
     "/categories/rumah/harga-cor-molen-untuk-rumah-di-angsana-pandeglang/",
     "/categories/rumah/harga-cor-molen-untuk-rumah-di-anyar-serang/",
-    "/categories/rumah/harga-cor-molen-untuk-rumah-di-banyusari-karawang/"
+    "/categories/rumah/harga-cor-molen-untuk-rumah-di-banyusari-karawang/",
+    "/categories/rumah/biaya-cor-readymix-untuk-rumah-di-warudoyong-sukabumi/",
+    "/categories/rumah/harga-cor-molen-untuk-rumah-di-baros-serang/",
+    "/categories/rumah/harga-cor-molen-untuk-rumah-di-bojong-picung-cianjur/",
+    "/categories/rumah/harga-cor-molen-untuk-rumah-di-cibadak-sukabumi/",
+    "/categories/rumah/harga-cor-molen-untuk-rumah-di-cibaliung-pandeglang/",
+    "/categories/rumah/harga-cor-molen-untuk-rumah-di-cibarusah-bekasi/",
+    "/categories/rumah/harga-cor-molen-untuk-rumah-di-cibeber-cianjur/",
+    "/categories/rumah/harga-cor-molen-untuk-rumah-di-cibinong-cianjur/"
   ],
   "failed": {
     "/categories/jalan/biaya-cor-molen-untuk-jalan-di-bebelan-bekasi/": 2,
@@ -985,10 +993,19 @@
     "/categories/rumah/biaya-cor-readymix-untuk-rumah-di-tegalwaru-karawang/": 2,
     "/categories/rumah/biaya-cor-readymix-untuk-rumah-di-teluk-jambe-timur-karawang/": 1,
     "/categories/rumah/biaya-cor-readymix-untuk-rumah-di-tempuran-karawang/": 2,
-    "/categories/rumah/biaya-cor-readymix-untuk-rumah-di-tiga-raksa-tangerang/": 1,
+    "/categories/rumah/biaya-cor-readymix-untuk-rumah-di-tiga-raksa-tangerang/": 2,
     "/categories/rumah/biaya-cor-readymix-untuk-rumah-di-warudoyong-sukabumi/": 1,
     "/categories/rumah/harga-cor-molen-untuk-rumah-di-baros-serang/": 1,
-    "/categories/rumah/harga-cor-molen-untuk-rumah-di-batuceper-tangerang/": 1,
-    "/categories/rumah/harga-cor-molen-untuk-rumah-di-bojong-pandeglang/": 1
+    "/categories/rumah/harga-cor-molen-untuk-rumah-di-batuceper-tangerang/": 2,
+    "/categories/rumah/harga-cor-molen-untuk-rumah-di-bojong-pandeglang/": 2,
+    "/categories/rumah/harga-cor-molen-untuk-rumah-di-bojongmanik-lebak/": 1,
+    "/categories/rumah/harga-cor-molen-untuk-rumah-di-bungursari-purwakarta/": 1,
+    "/categories/rumah/harga-cor-molen-untuk-rumah-di-cadasari-pandeglang/": 1,
+    "/categories/rumah/harga-cor-molen-untuk-rumah-di-cariu-bogor/": 1,
+    "/categories/rumah/harga-cor-molen-untuk-rumah-di-ciampea-bogor/": 1,
+    "/categories/rumah/harga-cor-molen-untuk-rumah-di-cianjur-cianjur/": 1,
+    "/categories/rumah/harga-cor-molen-untuk-rumah-di-ciawi-bogor/": 1,
+    "/categories/rumah/harga-cor-molen-untuk-rumah-di-cibeber-cilegon/": 1,
+    "/categories/rumah/harga-cor-molen-untuk-rumah-di-cibeureum-sukabumi/": 1
   }
 }
