@@ -776,7 +776,13 @@
     "/categories/rumah/jasa-cor-molen-untuk-rumah-di-cibaliung-pandeglang/",
     "/categories/rumah/jasa-cor-molen-untuk-rumah-di-cibinong-bogor/",
     "/categories/rumah/jasa-cor-molen-untuk-rumah-di-cikupa-tangerang/",
-    "/categories/rumah/jasa-cor-molen-untuk-rumah-di-ciputat-timur-tangerang-selatan/"
+    "/categories/rumah/jasa-cor-molen-untuk-rumah-di-ciputat-timur-tangerang-selatan/",
+    "/categories/rumah/jasa-cor-molen-untuk-rumah-di-cigudeg-bogor/",
+    "/categories/rumah/jasa-cor-molen-untuk-rumah-di-cilegon/",
+    "/categories/rumah/jasa-cor-molen-untuk-rumah-di-curugkembar-sukabumi/",
+    "/categories/rumah/jasa-cor-molen-untuk-rumah-di-dramaga-bogor/",
+    "/categories/rumah/jasa-cor-molen-untuk-rumah-di-gerogol-cilegon/",
+    "/categories/rumah/jasa-cor-molen-untuk-rumah-di-gunung-kaler-tangerang/"
   ],
   "failed": {
     "/categories/jalan/biaya-cor-molen-untuk-jalan-di-bebelan-bekasi/": 2,
@@ -1265,15 +1271,21 @@
     "/categories/rumah/jasa-cor-molen-untuk-rumah-di-cibaliung-pandeglang/": 1,
     "/categories/rumah/jasa-cor-molen-untuk-rumah-di-cibatu-purwakarta/": 2,
     "/categories/rumah/jasa-cor-molen-untuk-rumah-di-cibinong-bogor/": 1,
-    "/categories/rumah/jasa-cor-molen-untuk-rumah-di-cibuaya-karawang/": 1,
-    "/categories/rumah/jasa-cor-molen-untuk-rumah-di-cicurug-sukabumi/": 1,
+    "/categories/rumah/jasa-cor-molen-untuk-rumah-di-cibuaya-karawang/": 2,
+    "/categories/rumah/jasa-cor-molen-untuk-rumah-di-cicurug-sukabumi/": 2,
     "/categories/rumah/jasa-cor-molen-untuk-rumah-di-cigudeg-bogor/": 1,
-    "/categories/rumah/jasa-cor-molen-untuk-rumah-di-cikadu-cianjur/": 1,
-    "/categories/rumah/jasa-cor-molen-untuk-rumah-di-cikakak-sukabumi/": 1,
-    "/categories/rumah/jasa-cor-molen-untuk-rumah-di-cilaku-cianjur/": 1,
-    "/categories/rumah/jasa-cor-molen-untuk-rumah-di-ciledug-tangerang/": 1,
+    "/categories/rumah/jasa-cor-molen-untuk-rumah-di-cikadu-cianjur/": 2,
+    "/categories/rumah/jasa-cor-molen-untuk-rumah-di-cikakak-sukabumi/": 2,
+    "/categories/rumah/jasa-cor-molen-untuk-rumah-di-cilaku-cianjur/": 2,
+    "/categories/rumah/jasa-cor-molen-untuk-rumah-di-ciledug-tangerang/": 2,
     "/categories/rumah/jasa-cor-molen-untuk-rumah-di-cilegon/": 1,
-    "/categories/rumah/jasa-cor-molen-untuk-rumah-di-cileles-lebak/": 1,
-    "/categories/rumah/jasa-cor-molen-untuk-rumah-di-cinangka-serang/": 1
+    "/categories/rumah/jasa-cor-molen-untuk-rumah-di-cileles-lebak/": 2,
+    "/categories/rumah/jasa-cor-molen-untuk-rumah-di-cinangka-serang/": 2,
+    "/categories/rumah/jasa-cor-molen-untuk-rumah-di-ciruas-serang/": 1,
+    "/categories/rumah/jasa-cor-molen-untuk-rumah-di-cisauk-tangerang/": 1,
+    "/categories/rumah/jasa-cor-molen-untuk-rumah-di-ciseeng-bogor/": 1,
+    "/categories/rumah/jasa-cor-molen-untuk-rumah-di-citamiang-sukabumi/": 1,
+    "/categories/rumah/jasa-cor-molen-untuk-rumah-di-curug-tangerang/": 1,
+    "/categories/rumah/jasa-cor-molen-untuk-rumah-di-gunung-puyuh-sukabumi/": 1
   }
 }
